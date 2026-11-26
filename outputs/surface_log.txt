@@ -1,0 +1,19 @@
+ML layer: XGB | Chicago CV macro-F1 (transfer set): 0.58
+cells: 3627 | surface rows: 43524
+           ml_safety  ml_anchored  safety
+slot_name                                
+00-04      86.699997         61.7    63.2
+04-08      91.699997         63.6    65.2
+08-12      85.400002         65.6    67.0
+12-16      80.099998         67.1    68.4
+16-20      79.599998         65.7    67.0
+20-24      81.300003         64.0    65.4
+band       Risky  Moderate   Safe
+slot_name                        
+00-04      0.114     0.711  0.175
+04-08      0.072     0.645  0.283
+08-12      0.055     0.599  0.346
+12-16      0.044     0.581  0.375
+16-20      0.064     0.610  0.326
+20-24      0.062     0.659  0.280
+ML layer vs mid-review score: rho -0.148 (rows), -0.174 (places)

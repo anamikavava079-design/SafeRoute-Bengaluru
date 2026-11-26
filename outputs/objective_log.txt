@@ -1,0 +1,36 @@
+  trip 1/30 done
+  trip 2/30 done
+  trip 3/30 done
+  trip 4/30 done
+  trip 5/30 done
+  trip 6/30 done
+  trip 7/30 done
+  trip 8/30 done
+  trip 9/30 done
+  trip 10/30 done
+  trip 11/30 done
+  trip 12/30 done
+  trip 13/30 done
+  trip 14/30 done
+  trip 15/30 done
+  trip 16/30 done
+  trip 17/30 done
+  trip 18/30 done
+  trip 19/30 done
+  trip 20/30 done
+  trip 21/30 done
+  trip 22/30 done
+  trip 23/30 done
+  trip 24/30 done
+  trip 25/30 done
+  trip 26/30 done
+  trip 27/30 done
+  trip 28/30 done
+  trip 29/30 done
+  trip 30/30 done
+                trips  share_with_safer_detour  mean_extra_pct  mean_safety_gain  mean_exposure_change_pct  share_exposure_reduced  mean_routes_shown
+slot  rank_by                                                                                                                                        
+00-04 exposure     30                    0.600           2.136             1.499                    -1.616                   0.500                3.0
+      safety       30                    0.933           9.854             2.533                     3.152                   0.333                3.0
+12-16 exposure     30                    0.667           2.494             1.931                    -2.734                   0.600                3.0
+      safety       30                    0.933           9.328             2.903                     0.774                   0.367                3.0

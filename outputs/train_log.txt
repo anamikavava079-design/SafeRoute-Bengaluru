@@ -1,0 +1,230 @@
+rows 26496 | class counts {'Safe': 11701, 'Moderate': 9993, 'Risky': 4802}
+
+=== feature set: binary
+    [binary/clf] fold 1 LR       0.1s
+    [binary/clf] fold 1 RF       1.3s
+    [binary/clf] fold 1 XGB      3.3s
+    [binary/clf] fold 1 MLP      5.6s
+    [binary/clf] fold 1 1D-CNN   6.3s
+    [binary/clf] fold 2 LR       0.1s
+    [binary/clf] fold 2 RF       1.6s
+    [binary/clf] fold 2 XGB      3.5s
+    [binary/clf] fold 2 MLP      4.5s
+    [binary/clf] fold 2 1D-CNN   4.8s
+    [binary/clf] fold 3 LR       0.1s
+    [binary/clf] fold 3 RF       1.4s
+    [binary/clf] fold 3 XGB      2.6s
+    [binary/clf] fold 3 MLP      3.6s
+    [binary/clf] fold 3 1D-CNN   9.5s
+    [binary/clf] fold 4 LR       0.1s
+    [binary/clf] fold 4 RF       1.9s
+    [binary/clf] fold 4 XGB      4.5s
+    [binary/clf] fold 4 MLP      6.4s
+    [binary/clf] fold 4 1D-CNN  23.0s
+    [binary/clf] fold 5 LR       0.1s
+    [binary/clf] fold 5 RF       2.1s
+    [binary/clf] fold 5 XGB      4.5s
+    [binary/clf] fold 5 MLP      5.7s
+    [binary/clf] fold 5 1D-CNN  12.4s
+
+=== feature set: distance
+    [distance/clf] fold 1 LR       0.1s
+    [distance/clf] fold 1 RF       2.7s
+    [distance/clf] fold 1 XGB      5.9s
+    [distance/clf] fold 1 MLP     10.0s
+    [distance/clf] fold 1 1D-CNN  10.1s
+    [distance/clf] fold 2 LR       0.1s
+    [distance/clf] fold 2 RF       2.8s
+    [distance/clf] fold 2 XGB      5.3s
+    [distance/clf] fold 2 MLP      7.1s
+    [distance/clf] fold 2 1D-CNN  11.6s
+    [distance/clf] fold 3 LR       0.1s
+    [distance/clf] fold 3 RF       2.9s
+    [distance/clf] fold 3 XGB      6.6s
+    [distance/clf] fold 3 MLP      8.1s
+    [distance/clf] fold 3 1D-CNN  15.4s
+    [distance/clf] fold 4 LR       0.2s
+    [distance/clf] fold 4 RF       2.7s
+    [distance/clf] fold 4 XGB      6.5s
+    [distance/clf] fold 4 MLP      9.2s
+    [distance/clf] fold 4 1D-CNN  11.0s
+    [distance/clf] fold 5 LR       0.2s
+    [distance/clf] fold 5 RF       2.8s
+    [distance/clf] fold 5 XGB      6.2s
+    [distance/clf] fold 5 MLP      9.2s
+    [distance/clf] fold 5 1D-CNN  15.7s
+
+=== feature set: full
+    [full/clf] fold 1 LR       0.5s
+    [full/clf] fold 1 RF       3.2s
+    [full/clf] fold 1 XGB      8.3s
+    [full/clf] fold 1 MLP      6.5s
+    [full/clf] fold 1 1D-CNN   9.8s
+    [full/clf] fold 2 LR       0.6s
+    [full/clf] fold 2 RF       3.1s
+    [full/clf] fold 2 XGB      8.2s
+    [full/clf] fold 2 MLP      9.8s
+    [full/clf] fold 2 1D-CNN  11.4s
+    [full/clf] fold 3 LR       0.5s
+    [full/clf] fold 3 RF       3.3s
+    [full/clf] fold 3 XGB      8.0s
+    [full/clf] fold 3 MLP     10.1s
+    [full/clf] fold 3 1D-CNN  16.8s
+    [full/clf] fold 4 LR       9.7s
+    [full/clf] fold 4 RF       3.1s
+    [full/clf] fold 4 XGB      7.9s
+    [full/clf] fold 4 MLP      6.0s
+    [full/clf] fold 4 1D-CNN  27.6s
+    [full/clf] fold 5 LR       3.5s
+    [full/clf] fold 5 RF       4.8s
+    [full/clf] fold 5 XGB     48.0s
+    [full/clf] fold 5 MLP     18.7s
+    [full/clf] fold 5 1D-CNN  22.1s
+
+=== feature set: transfer_binary
+    [transfer_binary/clf] fold 1 LR       0.1s
+    [transfer_binary/clf] fold 1 RF       1.4s
+    [transfer_binary/clf] fold 1 XGB      5.1s
+    [transfer_binary/clf] fold 1 MLP     28.0s
+    [transfer_binary/clf] fold 1 1D-CNN  38.3s
+    [transfer_binary/clf] fold 2 LR       0.2s
+    [transfer_binary/clf] fold 2 RF       2.3s
+    [transfer_binary/clf] fold 2 XGB      6.3s
+    [transfer_binary/clf] fold 2 MLP     12.3s
+    [transfer_binary/clf] fold 2 1D-CNN  30.4s
+    [transfer_binary/clf] fold 3 LR       0.2s
+    [transfer_binary/clf] fold 3 RF       2.6s
+    [transfer_binary/clf] fold 3 XGB      6.2s
+    [transfer_binary/clf] fold 3 MLP     32.2s
+    [transfer_binary/clf] fold 3 1D-CNN 112.8s
+    [transfer_binary/clf] fold 4 LR       0.1s
+    [transfer_binary/clf] fold 4 RF       1.4s
+    [transfer_binary/clf] fold 4 XGB      6.2s
+    [transfer_binary/clf] fold 4 MLP     25.3s
+    [transfer_binary/clf] fold 4 1D-CNN  49.2s
+    [transfer_binary/clf] fold 5 LR       0.1s
+    [transfer_binary/clf] fold 5 RF       1.4s
+    [transfer_binary/clf] fold 5 XGB      2.9s
+    [transfer_binary/clf] fold 5 MLP     10.6s
+    [transfer_binary/clf] fold 5 1D-CNN  22.4s
+
+=== feature set: transfer_distance
+    [transfer_distance/clf] fold 1 LR       0.1s
+    [transfer_distance/clf] fold 1 RF       2.7s
+    [transfer_distance/clf] fold 1 XGB      5.4s
+    [transfer_distance/clf] fold 1 MLP     14.2s
+    [transfer_distance/clf] fold 1 1D-CNN  14.4s
+    [transfer_distance/clf] fold 2 LR       0.1s
+    [transfer_distance/clf] fold 2 RF       2.6s
+    [transfer_distance/clf] fold 2 XGB      5.1s
+    [transfer_distance/clf] fold 2 MLP     15.1s
+    [transfer_distance/clf] fold 2 1D-CNN  17.6s
+    [transfer_distance/clf] fold 3 LR       0.1s
+    [transfer_distance/clf] fold 3 RF       2.7s
+    [transfer_distance/clf] fold 3 XGB      5.4s
+    [transfer_distance/clf] fold 3 MLP     15.9s
+    [transfer_distance/clf] fold 3 1D-CNN  18.2s
+    [transfer_distance/clf] fold 4 LR       0.1s
+    [transfer_distance/clf] fold 4 RF       2.5s
+    [transfer_distance/clf] fold 4 XGB      5.5s
+    [transfer_distance/clf] fold 4 MLP     15.6s
+    [transfer_distance/clf] fold 4 1D-CNN  18.0s
+    [transfer_distance/clf] fold 5 LR       0.1s
+    [transfer_distance/clf] fold 5 RF       2.5s
+    [transfer_distance/clf] fold 5 XGB      5.8s
+    [transfer_distance/clf] fold 5 MLP     16.3s
+    [transfer_distance/clf] fold 5 1D-CNN  11.9s
+
+=== feature set: transfer
+    [transfer/clf] fold 1 LR       0.4s
+    [transfer/clf] fold 1 RF       3.0s
+    [transfer/clf] fold 1 XGB      7.8s
+    [transfer/clf] fold 1 MLP      9.2s
+    [transfer/clf] fold 1 1D-CNN  12.2s
+    [transfer/clf] fold 2 LR       0.5s
+    [transfer/clf] fold 2 RF       3.0s
+    [transfer/clf] fold 2 XGB      7.5s
+    [transfer/clf] fold 2 MLP      8.5s
+    [transfer/clf] fold 2 1D-CNN  15.4s
+    [transfer/clf] fold 3 LR       0.5s
+    [transfer/clf] fold 3 RF       3.0s
+    [transfer/clf] fold 3 XGB      9.3s
+    [transfer/clf] fold 3 MLP     12.6s
+    [transfer/clf] fold 3 1D-CNN  10.0s
+    [transfer/clf] fold 4 LR       0.3s
+    [transfer/clf] fold 4 RF       2.6s
+    [transfer/clf] fold 4 XGB      5.6s
+    [transfer/clf] fold 4 MLP      7.6s
+    [transfer/clf] fold 4 1D-CNN   6.5s
+    [transfer/clf] fold 5 LR       0.3s
+    [transfer/clf] fold 5 RF       2.5s
+    [transfer/clf] fold 5 XGB      6.3s
+    [transfer/clf] fold 5 MLP      7.1s
+    [transfer/clf] fold 5 1D-CNN   6.2s
+
+       Feature set  Model  Accuracy  Balanced acc  Precision (macro)  Recall (macro)  F1 (macro)  ROC-AUC (macro OvR)  Risky recall  Risky precision
+           binary     LR     0.622         0.631              0.601           0.631       0.605                0.801         0.710            0.483
+           binary     RF     0.628         0.631              0.607           0.631       0.613                0.805         0.676            0.510
+           binary    XGB     0.623         0.628              0.602           0.628       0.609                0.805         0.680            0.501
+           binary    MLP     0.619         0.637              0.602           0.637       0.601                0.806         0.759            0.469
+           binary 1D-CNN     0.615         0.623              0.593           0.623       0.597                0.798         0.701            0.473
+         distance     LR     0.622         0.632              0.601           0.632       0.606                0.803         0.712            0.485
+         distance     RF     0.640         0.639              0.619           0.639       0.626                0.813         0.665            0.540
+         distance    XGB     0.639         0.639              0.618           0.639       0.625                0.813         0.668            0.534
+         distance    MLP     0.626         0.642              0.607           0.642       0.609                0.810         0.757            0.482
+         distance 1D-CNN     0.615         0.631              0.597           0.631       0.601                0.800         0.737            0.476
+             full     LR     0.629         0.639              0.609           0.639       0.616                0.807         0.719            0.501
+             full     RF     0.634         0.632              0.615           0.632       0.622                0.808         0.651            0.548
+             full    XGB     0.638         0.639              0.618           0.639       0.626                0.814         0.668            0.541
+             full    MLP     0.618         0.633              0.599           0.633       0.602                0.804         0.743            0.480
+             full 1D-CNN     0.610         0.622              0.590           0.622       0.596                0.795         0.706            0.478
+  transfer_binary     LR     0.520         0.528              0.512           0.528       0.504                0.714         0.588            0.329
+  transfer_binary     RF     0.512         0.511              0.495           0.511       0.493                0.701         0.529            0.330
+  transfer_binary    XGB     0.518         0.517              0.501           0.517       0.499                0.705         0.542            0.334
+  transfer_binary    MLP     0.516         0.522              0.504           0.522       0.497                0.705         0.581            0.331
+  transfer_binary 1D-CNN     0.507         0.509              0.493           0.509       0.487                0.693         0.551            0.318
+transfer_distance     LR     0.537         0.552              0.529           0.552       0.523                0.731         0.642            0.354
+transfer_distance     RF     0.573         0.552              0.544           0.552       0.546                0.747         0.493            0.430
+transfer_distance    XGB     0.571         0.556              0.545           0.556       0.549                0.746         0.514            0.432
+transfer_distance    MLP     0.552         0.558              0.534           0.558       0.532                0.735         0.620            0.382
+transfer_distance 1D-CNN     0.542         0.539              0.520           0.539       0.521                0.720         0.556            0.378
+         transfer     LR     0.573         0.581              0.555           0.581       0.556                0.760         0.644            0.404
+         transfer     RF     0.595         0.582              0.570           0.582       0.574                0.773         0.558            0.475
+         transfer    XGB     0.598         0.588              0.575           0.588       0.580                0.777         0.569            0.479
+         transfer    MLP     0.573         0.576              0.551           0.576       0.554                0.757         0.625            0.416
+         transfer 1D-CNN     0.558         0.557              0.535           0.557       0.538                0.739         0.587            0.403
+
+=== regression (full feature set, target = log(1 + incident rate 2024))
+    [full/reg] fold 1 LR       0.1s
+    [full/reg] fold 1 RF      22.9s
+    [full/reg] fold 1 XGB      2.1s
+    [full/reg] fold 1 MLP      5.6s
+    [full/reg] fold 1 1D-CNN  13.3s
+    [full/reg] fold 2 LR       0.1s
+    [full/reg] fold 2 RF      24.8s
+    [full/reg] fold 2 XGB      2.4s
+    [full/reg] fold 2 MLP      5.1s
+    [full/reg] fold 2 1D-CNN   6.9s
+    [full/reg] fold 3 LR       0.1s
+    [full/reg] fold 3 RF      22.8s
+    [full/reg] fold 3 XGB      2.1s
+    [full/reg] fold 3 MLP      6.7s
+    [full/reg] fold 3 1D-CNN  12.0s
+    [full/reg] fold 4 LR       0.2s
+    [full/reg] fold 4 RF      24.9s
+    [full/reg] fold 4 XGB      2.5s
+    [full/reg] fold 4 MLP     10.0s
+    [full/reg] fold 4 1D-CNN  13.7s
+    [full/reg] fold 5 LR       0.1s
+    [full/reg] fold 5 RF      25.6s
+    [full/reg] fold 5 XGB      3.2s
+    [full/reg] fold 5 MLP     13.6s
+    [full/reg] fold 5 1D-CNN  10.8s
+ Model    R2   MAE  RMSE
+    LR 0.481 0.369 0.475
+    RF 0.493 0.369 0.469
+   XGB 0.497 0.365 0.468
+   MLP 0.479 0.370 0.476
+1D-CNN 0.430 0.385 0.498
+
+saved results, figures and transfer models; best transfer model: XGB

@@ -1,0 +1,4 @@
+h_km,mean_street_safety,share_streets_covered(C>0.5),mean_extra_dist_pct,mean_exposure_cut_pct,mean_safety_gain
+0.3,59.985,0.065,5.858,2.683,3.815
+0.6,61.175,0.183,5.578,0.462,2.304
+1.0,62.073,0.329,2.434,-0.738,0.614

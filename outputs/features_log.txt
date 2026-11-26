@@ -1,0 +1,18 @@
+incidents per year:
+ year                      2023   2024
+primary_type                         
+ASSAULT                  16171  16769
+BATTERY                  20223  21602
+CRIMINAL SEXUAL ASSAULT   1276   1276
+KIDNAPPING                  86     58
+ROBBERY                  10805   8862
+SEX OFFENSE               1045    954
+STALKING                   268    266
+cells: 2208
+thresholds: Safe <= 0.00 < Moderate <= 2.29 < Risky (per 100 days)
+safety_label
+Safe        11701
+Moderate     9993
+Risky        4802
+Name: count, dtype: int64
+rows: 26496 cols: 100 blocks: 190

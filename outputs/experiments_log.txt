@@ -1,0 +1,40 @@
+road graph: 178907 nodes, 449352 edges
+
+== 1. Demo: Majestic -> Koramangala
+        time colour  beta  length_km  safety     band
+2 PM (12-16)  green    16      13.48    70.5 Moderate
+2 PM (12-16)   gold     4       8.78    65.3 Moderate
+2 PM (12-16)    red     0       8.75    65.1 Moderate
+3 AM (00-04)  green    16      12.57    64.5 Moderate
+3 AM (00-04)   gold     4       8.78    58.5 Moderate
+3 AM (00-04)    red     0       8.75    58.2 Moderate
+
+== 2. Trade-off over random trips
+experiment sub-graph: 80079 nodes
+            mean_length_km  mean_safety  mean_extra_dist_pct  mean_exposure_cut_pct  mean_safety_gain  share_trips_rerouted
+slot  beta                                                                                                                 
+00-04 0               8.19        58.46                 0.00                   0.00              0.00                  0.00
+      1               8.35        59.81                 1.73                   1.66              1.35                  0.80
+      2               8.45        60.17                 2.99                   1.35              1.71                  0.87
+      4               8.71        60.74                 5.69                   0.31              2.28                  0.90
+      8               8.90        61.09                 7.98                  -0.84              2.63                  0.92
+      16              9.14        61.35                10.68                  -2.48              2.89                  0.95
+      32              9.31        61.56                12.62                  -3.70              3.09                  0.98
+12-16 0               8.19        63.80                 0.00                   0.00              0.00                  0.00
+      1               8.35        65.15                 1.78                   2.02              1.35                  0.73
+      2               8.51        65.59                 3.24                   1.95              1.80                  0.82
+      4               8.73        66.10                 5.80                   1.07              2.31                  0.88
+      8               8.96        66.47                 8.36                  -0.13              2.67                  0.93
+      16              9.12        66.71                10.45                  -1.15              2.91                  0.93
+      32              9.24        66.81                11.81                  -1.91              3.01                  0.93
+
+== 3. Kernel bandwidth h sensitivity (beta = 4, 30 trips, 3 AM, street level)
+ h_km  mean_street_safety  share_streets_covered(C>0.5)  mean_extra_dist_pct  mean_exposure_cut_pct  mean_safety_gain
+  0.3           59.985001                         0.065                5.858                  2.683             3.815
+  0.6           61.174999                         0.183                5.578                  0.462             2.304
+  1.0           62.073002                         0.329                2.434                 -0.738             0.614
+
+== 4. ML-only surface vs combined surface (beta = 4, 30 trips, 3 AM)
+    surface  mean_extra_dist_pct  mean_exposure_cut_pct  mean_route_safety  mean_safety_gain
+ml_anchored                 6.25                   3.58              50.88               4.9
+     safety                 5.58                   0.46              60.81               2.3

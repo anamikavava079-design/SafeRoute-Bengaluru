@@ -1,0 +1,49 @@
+C:\Users\CHAITHRA M\Downloads\SafeRoute_Bengaluru_Phase2\src\04_midreview_distance.py:51: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["y_clf"] = df.safety_label.map({k: i for i, k in enumerate(CLASSES)})
+rows 1530 | one-hot place columns: 10
+=== mid-review (one-hot 0/1)
+=== distances
+=== distances + lat/long
+=== distances + rings + lat/long
+                    Features  Model  Accuracy  Balanced acc  Precision (macro)  Recall (macro)  F1 (macro)  ROC-AUC (macro OvR)  Risky recall  Risky precision
+    mid-review (one-hot 0/1)     LR     0.676         0.729              0.627           0.729       0.645                0.870         0.747            0.366
+    mid-review (one-hot 0/1)     RF     0.720         0.721              0.651           0.721       0.674                0.863         0.626            0.441
+    mid-review (one-hot 0/1)    XGB     0.734         0.643              0.657           0.643       0.648                0.841         0.397            0.483
+    mid-review (one-hot 0/1)    MLP     0.654         0.730              0.617           0.730       0.630                0.870         0.776            0.352
+    mid-review (one-hot 0/1) 1D-CNN     0.669         0.745              0.629           0.745       0.644                0.873         0.793            0.368
+                   distances     LR     0.676         0.724              0.625           0.724       0.645                0.869         0.741            0.371
+                   distances     RF     0.726         0.701              0.656           0.701       0.673                0.860         0.563            0.483
+                   distances    XGB     0.731         0.601              0.654           0.601       0.619                0.840         0.293            0.481
+                   distances    MLP     0.651         0.716              0.609           0.716       0.624                0.862         0.747            0.357
+                   distances 1D-CNN     0.683         0.716              0.626           0.716       0.647                0.867         0.707            0.387
+        distances + lat/long     LR     0.679         0.724              0.627           0.724       0.647                0.868         0.741            0.371
+        distances + lat/long     RF     0.723         0.698              0.655           0.698       0.671                0.859         0.569            0.493
+        distances + lat/long    XGB     0.736         0.596              0.656           0.596       0.614                0.836         0.259            0.479
+        distances + lat/long    MLP     0.657         0.724              0.615           0.724       0.631                0.864         0.776            0.360
+        distances + lat/long 1D-CNN     0.697         0.715              0.634           0.715       0.657                0.862         0.684            0.401
+distances + rings + lat/long     LR     0.648         0.669              0.591           0.669       0.609                0.824         0.638            0.339
+distances + rings + lat/long     RF     0.711         0.666              0.634           0.666       0.646                0.843         0.477            0.449
+distances + rings + lat/long    XGB     0.720         0.582              0.630           0.582       0.597                0.829         0.247            0.430
+distances + rings + lat/long    MLP     0.658         0.688              0.601           0.688       0.619                0.849         0.649            0.345
+distances + rings + lat/long 1D-CNN     0.703         0.679              0.632           0.679       0.648                0.841         0.592            0.402
+                    Features  Model    R2   MAE  RMSE
+    mid-review (one-hot 0/1)     LR 0.694 4.880 6.061
+    mid-review (one-hot 0/1)     RF 0.651 5.156 6.473
+    mid-review (one-hot 0/1)    XGB 0.636 5.258 6.606
+    mid-review (one-hot 0/1)    MLP 0.676 5.000 6.240
+    mid-review (one-hot 0/1) 1D-CNN 0.684 4.959 6.157
+                   distances     LR 0.690 4.901 6.100
+                   distances     RF 0.632 5.290 6.648
+                   distances    XGB 0.629 5.348 6.675
+                   distances    MLP 0.673 5.039 6.268
+                   distances 1D-CNN 0.685 4.935 6.151
+        distances + lat/long     LR 0.688 4.912 6.115
+        distances + lat/long     RF 0.630 5.306 6.668
+        distances + lat/long    XGB 0.630 5.327 6.664
+        distances + lat/long    MLP 0.673 5.031 6.262
+        distances + lat/long 1D-CNN 0.662 5.120 6.372
+distances + rings + lat/long     LR 0.626 5.390 6.702
+distances + rings + lat/long     RF 0.620 5.377 6.753
+distances + rings + lat/long    XGB 0.623 5.373 6.724
+distances + rings + lat/long    MLP 0.617 5.426 6.782
+distances + rings + lat/long 1D-CNN 0.620 5.404 6.753
